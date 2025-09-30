@@ -9,7 +9,7 @@ print(imagem_cinza)
 
 detector_relogio = cv2.CascadeClassifier('./Cascades/clocks.xml')
 
-deteccoes = detector_relogio.detectMultiScale(imagem_cinza, scaleFactor=1.01, maxSize=(100,100), minSize=(60, 60))
+deteccoes = detector_relogio.detectMultiScale(imagem_cinza, scaleFactor=1.01, maxSize=(100,100), minSize=(60, 60), minNeighbors=1)
 
 for x, y, w, h in deteccoes:
     print (w, h)
